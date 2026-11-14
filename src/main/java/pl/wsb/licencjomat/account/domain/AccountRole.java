@@ -1,4 +1,4 @@
-package pl.wsb.projekt.account.domain;
+package pl.wsb.licencjomat.account.domain;
 
 public enum AccountRole {
     USER,
