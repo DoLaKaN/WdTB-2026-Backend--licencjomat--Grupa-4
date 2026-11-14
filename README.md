@@ -132,6 +132,31 @@ Na koniec zajęć zespół pokazuje prowadzącemu przebieg „Testy i reguły”
 Przebieg można uruchomić ręcznie: *Actions* → *Testy i reguły* → *Run workflow* → numer laboratorium `2`.
 Opcjonalnie zespół tworzy tag `lab-2` (okno *Git* → *Log* → prawy przycisk na commicie → *New Tag…*, potem *Git → Push* z *Push Tags*).
 
+## LAB 03 · schemat Licencjomatu
+
+Projekt ma pięć własnych tabel: `customer`, `product`, `sale`, `notification` i `pricing_rule`.
+Aktualny diagram i lista kluczy obcych znajdują się w [SCHEMAT.md](SCHEMAT.md).
+
+- `Customer.account`: opcjonalne konto klienta (`@OneToOne`); jedna firma ma najwyżej jedno konto.
+- `Customer.sales`: historia zakupów (`@OneToMany(mappedBy = "customer")`).
+- `Sale.customer` i `Sale.product`: wymagane relacje `@ManyToOne`. `Sale` jest encją łączącą klientów
+  z produktami, z własnymi danymi: kluczem licencyjnym, datami, ceną zakupu i statusem. Jeden klient może
+  kupić wiele produktów, a produkt może mieć wielu klientów; ponowny zakup tworzy osobną sprzedaż.
+- `Notification.sale`: powiadomienie o konkretnej licencji; odbiorca wynika z klienta tej sprzedaży.
+- `PricingRule.product`: rabat na odnowienie produktu w określonym przedziale dat. Historyczna cena
+  zakupu pozostaje w `Sale.totalPrice`.
+
+Wszystkie relacje mają `FetchType.LAZY`. `SaleRepository.findByCustomer_TaxNumber` wyszukuje zakupy
+przez relację do klienta. Dane startowe pokazują obie strony relacji wiele-do-wielu i zawierają co najmniej
+trzy wiersze w każdej tabeli. LAB 03 przygotowuje model danych; wysyłanie powiadomień i obliczanie cen
+nie są jeszcze zaimplementowane.
+
+Przed lokalnym sprawdzeniem zsynchronizujcie fork z szablonem prowadzącego (Sync fork i Pull),
+aby otrzymać reguły LAB 03 — starszy zestaw reguł LAB 01–02 nie sprawdzi R3.xx i nie wygeneruje diagramu.
+Nie zmieniajcie samodzielnie reguł ani workflow. Następnie uruchomcie Maven → Lifecycle → `verify`
+(`lab` w `pom.xml` wynosi `3`). Po zmianie encji ponownie wygenerujcie i dołączcie `SCHEMAT.md`.
+Do oddania potrzebne są commit, push oraz tag `lab-3` wypchnięty przed terminem.
+
 ## Konwencja nazw
 
 | Gdzie | Wzór |

@@ -57,13 +57,14 @@
     <ul>
       <li><b>LAB 01:</b> nazwa projektu, konta zespołu, wizytówka, wizja projektu</li>
       <li><b>LAB 02:</b> encje JPA i tabele <code>customer</code> (klienci), <code>product</code> (produkty), <code>sale</code> (sprzedaż), bez relacji; po 3 przykładowe rekordy w każdej tabeli z pliku <code>data.sql</code></li>
+      <li><b>LAB 03:</b> sprzedaż powiązana z klientem i produktem, konto klienta, historia zakupów, tabele <code>notification</code> (powiadomienia) i <code>pricing_rule</code> (reguły cenowe), dane z kluczami obcymi, relacje LAZY, repozytorium wyszukujące zakupy po NIP-ie klienta oraz diagram w <code>SCHEMAT.md</code>. Relację wiele-do-wielu klientów i produktów opisuje encja <code>Sale</code> z danymi zakupu.</li>
     </ul>
     <p class="muted">Na kolejnych laboratoriach dopisujcie tu kolejne punkty.</p>
   </section>
 
   <section class="card">
     <h2>1. Zajrzyjcie do bazy danych</h2>
-    <p>Aplikacja ma wbudowaną bazę H2. Na start jest w niej jedna tabela, <code>user_account</code>, z kontami z pliku <code>data.sql</code>.</p>
+    <p>Aplikacja ma wbudowaną bazę H2 z kontami użytkowników, klientami, produktami, sprzedażą, powiadomieniami i regułami cenowymi. Dane startowe pochodzą z pliku <code>data.sql</code>.</p>
     <table>
       <tr><td>JDBC URL</td><td><code>jdbc:h2:file:./data/wdtb</code></td></tr>
       <tr><td>Użytkownik</td><td><code>sa</code></td></tr>
