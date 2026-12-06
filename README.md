@@ -152,8 +152,6 @@ Instrukcja krok po kroku: `docs/lab03.html`. Warunek przystąpienia: skończone 
 Zadanie można oddać na zajęciach albo dokończyć w domu i oddać najpóźniej w niedzielę 22 listopada 2026 do godz. 23:59. Oddanie to tag `lab-3`
 (okno *Git* → *Log* → prawy przycisk na commicie → *New Tag…*, potem *Git → Push* z *Push Tags*); ocena wynika z przebiegu
 „Testy i reguły” dla tego tagu: zielony etap „Ocena 3” to 3, także „Ocena 4” to 4, wszystkie trzy to 5.
-<<<<<<< HEAD
-=======
 
 ## Co zmodyfikować na LAB 04
 
@@ -172,7 +170,6 @@ zespół może je zrealizować albo ułożyć własne pytania, a kryteria w obu 
 Oddanie tagiem `lab-4` najpóźniej w niedzielę 6 grudnia 2026 do godz. 23:59; ocena wynika z przebiegu „Testy i reguły” dla tego tagu,
 tak samo jak w LAB 03.
 
->>>>>>> upstream/main
 ## Konwencja nazw
 
 | Gdzie | Wzór |
