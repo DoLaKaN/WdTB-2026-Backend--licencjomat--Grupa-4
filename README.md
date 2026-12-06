@@ -11,7 +11,8 @@ Materiały przygotował: **Wojciech Koszela**, prowadzący
 **Dokumentacja: [wkoszela.github.io/WdTB-2026-Backend--projectname--](https://wkoszela.github.io/WdTB-2026-Backend--projectname--/)**
 (instrukcje: [LAB 01](https://wkoszela.github.io/WdTB-2026-Backend--projectname--/lab01.html),
 [LAB 02](https://wkoszela.github.io/WdTB-2026-Backend--projectname--/lab02.html),
-[LAB 03](https://wkoszela.github.io/WdTB-2026-Backend--projectname--/lab03.html)).
+[LAB 03](https://wkoszela.github.io/WdTB-2026-Backend--projectname--/lab03.html),
+[LAB 04](https://wkoszela.github.io/WdTB-2026-Backend--projectname--/lab04.html)).
 Są tam instrukcje do zajęć, wymagania, zasady zaliczenia i opis reguł projektu.
 **Arkusz zespołów (Excel): [otwórz w SharePoint](https://m365ht-my.sharepoint.com/:x:/g/personal/wojciech_koszela_wroclaw_merito_pl/IQCEEPWN_2owS6zMeDfSfeG-AXpOGAC7AgOlj9SAudd8Y0w?e=S2s4H9)**, zakładka Waszej grupy.
 Te same strony znajdują się w katalogu [`docs/`](docs/index.html); po sklonowaniu repozytorium można je otworzyć lokalnie w przeglądarce.
@@ -29,8 +30,8 @@ Te same strony znajdują się w katalogu [`docs/`](docs/index.html); po sklonowa
 | LAB 01 | Start: projekt, aplikacja i opis pomysłu (bez oceny) |
 | LAB 02 | Encje JPA i dane startowe (ocena z pokazanego przebiegu w GitHub Actions) |
 | LAB 03 | Relacje między tabelami, skończony schemat bazy (można dokończyć w domu; oddanie tagiem `lab-3` do niedzieli 22 listopada 2026, godz. 23:59) |
-| LAB 04 | Zapytania, serwisy i komponenty |
-| LAB 05 | Kontrolery REST |
+| LAB 04 | Zapytania: własne pytania inwestora zespołu, gałęzie i Pull Requesty (można dokończyć w domu; oddanie tagiem `lab-4` do niedzieli 6 grudnia 2026, godz. 23:59) |
+| LAB 05 | Serwisy i kontrolery REST |
 | LAB 06 | Rozbudowa: zdarzenia, konfiguracja, zadania cykliczne |
 | LAB 07 | Odrabianie |
 
