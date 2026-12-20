@@ -1,0 +1,30 @@
+@sales = http://localhost:8080/api/sales
+
+### Lista sprzedaży
+GET {{sales}}
+
+### Zakup Magazynex przez Biuro Alfa (201, PENDING)
+POST {{sales}}
+Content-Type: application/json
+
+{
+  "customerId": 1,
+  "productId": 2
+}
+
+### Brak ID produktu (400)
+POST {{sales}}
+Content-Type: application/json
+
+{
+  "customerId": 1
+}
+
+### Nieistniejący klient (404)
+POST {{sales}}
+Content-Type: application/json
+
+{
+  "customerId": 999,
+  "productId": 2
+}
