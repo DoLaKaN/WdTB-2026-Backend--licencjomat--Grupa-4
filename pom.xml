@@ -99,7 +99,7 @@
                 <artifactId>maven-surefire-plugin</artifactId>
                 <configuration>
                     <systemPropertyVariables>
-                        <lab>${lab}</lab>
+                        <lab>${5}</lab>
                         <project.dir>${project.basedir}</project.dir>
                     </systemPropertyVariables>
                     <trimStackTrace>true</trimStackTrace>
